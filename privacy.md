@@ -1,6 +1,6 @@
 # ShipSignal Privacy Policy
 
-**Last updated: 18 December 2026**
+**Last updated: 20 December 2026**
 
 ## 1. Introduction
 
@@ -73,13 +73,9 @@ The application does not send Jira assessment data to external generative AI ser
 
 ## 7. Personal Data Reporting and Erasure
 
-ShipSignal's proposed updated release includes account-specific personal data reporting and erasure functionality designed to support Atlassian's privacy requirements.
+ShipSignal stores user-linked release assessments in Atlassian Forge-hosted storage so authorised users can retrieve their assessment history. It uses Atlassian’s Personal Data Reporting API to report retained Atlassian account identifiers and is designed to erase or refresh associated personal data when Atlassian indicates action is required. For privacy requests, contact [anayamanik34@gmail.com](mailto:anayamanik34@gmail.com).
 
-
-
-This functionality is undergoing final compliance and hosted verification before external distribution.
-
-
+Live personal data reporting was verified in a dedicated Development environment. Hosted closed-account erasure verification remains incomplete, and reporting and erasure have not yet been verified on a Production installation.
 
 Users may contact the developer to request access to, correction of, or deletion of personal information associated with their use of ShipSignal.
 
